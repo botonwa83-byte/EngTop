@@ -36,7 +36,7 @@ enum AdaptiveLayout {
 
 // MARK: - 容器宽度读取
 
-private struct ContentWidthPreferenceKey: PreferenceKey {
+struct ContentWidthPreferenceKey: PreferenceKey {
     static var defaultValue: CGFloat = 0
     static func reduce(value: inout CGFloat, nextValue: () -> CGFloat) {
         value = max(value, nextValue())

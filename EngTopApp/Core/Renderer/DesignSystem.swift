@@ -73,15 +73,26 @@ extension View {
 private struct ReadableWidthModifier: ViewModifier {
     let maxWidth: CGFloat
     @Environment(\.horizontalSizeClass) private var sizeClass
+    @State private var measuredWidth: CGFloat = 0
 
     func body(content: Content) -> some View {
-        GeometryReader { proxy in
-            if AdaptiveLayout.isWide(width: proxy.size.width, sizeClass: sizeClass) {
-                content
+        // 只能用 background 里的 GeometryReader 测量宽度：直接把滚动内容包进
+        // GeometryReader 会让 ScrollView 的 contentSize 塌成极小值，导致翻不到底。
+        let measured = content
+            .background(
+                GeometryReader { proxy in
+                    Color.clear.preference(key: ContentWidthPreferenceKey.self, value: proxy.size.width)
+                }
+            )
+            .onPreferenceChange(ContentWidthPreferenceKey.self) { measuredWidth = $0 }
+
+        Group {
+            if AdaptiveLayout.isWide(width: measuredWidth, sizeClass: sizeClass) {
+                measured
                     .frame(maxWidth: maxWidth)
                     .frame(maxWidth: .infinity)   // 撑满可用宽度并把受限内容居中
             } else {
-                content
+                measured
             }
         }
     }

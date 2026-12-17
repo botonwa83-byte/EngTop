@@ -17,6 +17,7 @@
 		16F88BF24C50BDAA1682047C /* PurchasePolicyTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = C87F2CF75F4DCE3E378FEF98 /* PurchasePolicyTests.swift */; };
 		17EC12C4760FB8D41BE509FB /* HighFreqPoint.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2FFAE82E81E8EA70C554B0B8 /* HighFreqPoint.swift */; };
 		184793DBD39E9AA269BF1600 /* WordBank.swift in Sources */ = {isa = PBXBuildFile; fileRef = 40B0DEE486A80883B8BA6C25 /* WordBank.swift */; };
+		1DF22F0679D2B715C9811058 /* ScrollViewLayoutTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4D22942FDD007D8E3C446932 /* ScrollViewLayoutTests.swift */; };
 		2222D7B1D92A528ABE43D5D9 /* GravityChallengeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E071059675211D459873AA4A /* GravityChallengeView.swift */; };
 		26AD0F65A4D19F3A8F97CB9F /* DiagnosisEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 84449B0FF24BFC1CA499FFE6 /* DiagnosisEngine.swift */; };
 		2EBE98D4B4E129F3662F5D2D /* PronounceButton.swift in Sources */ = {isa = PBXBuildFile; fileRef = C33B57D0FAC36288DA83279B /* PronounceButton.swift */; };
@@ -147,6 +148,7 @@
 		4490F6005AE51FAD89564BA1 /* QuestionBank+Extended3.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "QuestionBank+Extended3.swift"; sourceTree = "<group>"; };
 		457069600A9A5101441F054A /* KnowledgeLesson.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KnowledgeLesson.swift; sourceTree = "<group>"; };
 		4781458E66980A8E3E6A7077 /* KnowledgeCatalogTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KnowledgeCatalogTests.swift; sourceTree = "<group>"; };
+		4D22942FDD007D8E3C446932 /* ScrollViewLayoutTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScrollViewLayoutTests.swift; sourceTree = "<group>"; };
 		50BDF7B32C75E4093B525A66 /* ListeningPlayerCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ListeningPlayerCard.swift; sourceTree = "<group>"; };
 		51840D7A706302729D79B24C /* CuratedKnowledgeQuestions.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CuratedKnowledgeQuestions.swift; sourceTree = "<group>"; };
 		58B3B831539411B5AD98251D /* HighFreqEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HighFreqEngine.swift; sourceTree = "<group>"; };
@@ -500,6 +502,7 @@
 				F0279FE2D8F4D7AD388975B3 /* LearningAbilityTests.swift */,
 				C87F2CF75F4DCE3E378FEF98 /* PurchasePolicyTests.swift */,
 				1C42B6681A0DE2861D76E182 /* ScoreEngineTests.swift */,
+				4D22942FDD007D8E3C446932 /* ScrollViewLayoutTests.swift */,
 			);
 			path = EngTopAppTests;
 			sourceTree = "<group>";
@@ -602,6 +605,7 @@
 				0E2AE371B4AB2E391952BE96 /* LearningAbilityTests.swift in Sources */,
 				16F88BF24C50BDAA1682047C /* PurchasePolicyTests.swift in Sources */,
 				49078B47CD7FD80EFA1C6CFF /* ScoreEngineTests.swift in Sources */,
+				1DF22F0679D2B715C9811058 /* ScrollViewLayoutTests.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
