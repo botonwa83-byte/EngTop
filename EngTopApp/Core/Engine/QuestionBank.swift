@@ -24,6 +24,7 @@ enum QuestionBank {
         result += passageDrillCloze
         result += passageDrillGrammar
         result += hardTier
+        result += eliteTier
         return result
     }()
 

@@ -29,7 +29,7 @@ struct EngAboutCard: View {
             }
             .font(AppFont.caption)
 
-            Text("EngTop · 英语登顶  v1.0.0\n© 2026 Top King. All rights reserved.")
+            Text("EngTop · 英语登顶  v\(AppVersion.short)\n© 2026 Top King. All rights reserved.")
                 .font(AppFont.caption)
                 .foregroundColor(.secondary)
                 .fixedSize(horizontal: false, vertical: true)

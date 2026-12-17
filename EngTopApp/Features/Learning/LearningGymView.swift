@@ -4,6 +4,7 @@ import SwiftUI
 struct LearningGymView: View {
     @ObservedObject private var progress = LearningProgressStore.shared
     @State private var stageFilter = "all"
+    @State private var abilityGridWidth: CGFloat = 0
 
     private var filteredMissions: [LearningMission] {
         guard stageFilter != "all", let stage = StudyStage(rawValue: stageFilter) else {
@@ -86,11 +87,15 @@ struct LearningGymView: View {
     private var abilityGrid: some View {
         VStack(alignment: .leading, spacing: Spacing.md) {
             SectionHeader(title: "六项学习能力", systemImage: "circle.hexagongrid.fill", accent: .apexMystery)
-            LazyVGrid(columns: [GridItem(.flexible()), GridItem(.flexible())], spacing: Spacing.sm) {
+            LazyVGrid(columns: AdaptiveLayout.gridColumns(width: abilityGridWidth,
+                                                           spacing: Spacing.sm,
+                                                           minTileWidth: 140),
+                      spacing: Spacing.sm) {
                 ForEach(LearningAbility.allCases) { ability in
                     abilityTile(ability)
                 }
             }
+            .onContentWidthChange { abilityGridWidth = $0 }
         }
     }
 

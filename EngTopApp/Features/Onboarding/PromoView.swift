@@ -118,12 +118,12 @@ struct PromoView: View {
 
                     VStack(spacing: 4) {
                         Text("学习能力闭环：识别考点 → 选择策略 → 输出答案 → 复盘提分").font(AppFont.small).foregroundColor(.apexEmerald)
-                        Text("英语登顶 EngTop  v1.0.0").font(AppFont.small).foregroundColor(.white.opacity(0.5))
+                        Text("英语登顶 EngTop  v\(AppVersion.short)").font(AppFont.small).foregroundColor(.white.opacity(0.5))
                         Text("© 2026 Top King. All rights reserved.").font(AppFont.micro).foregroundColor(.white.opacity(0.35))
                     }
                     .padding(.top, 22).padding(.bottom, 120)
                 }
-                .frame(maxWidth: 600).frame(maxWidth: .infinity)
+                .readableWidth(600)
                 .opacity(appeared ? 1 : 0).offset(y: appeared ? 0 : 24)
             }
 

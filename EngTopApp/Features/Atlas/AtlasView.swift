@@ -6,6 +6,7 @@ struct AtlasView: View {
     @ObservedObject private var vocabStore = VocabStore.shared
     @ObservedObject private var knowledgeProgress = KnowledgeProgressStore.shared
     @ObservedObject private var methodStore = StudyMethodStore.shared
+    @State private var libraryGridWidth: CGFloat = 0
 
     var body: some View {
         NavigationStack {
@@ -96,8 +97,7 @@ struct AtlasView: View {
     private var libraryGrid: some View {
         VStack(alignment: .leading, spacing: Spacing.md) {
             SectionHeader(title: "五个库", systemImage: "square.grid.2x2", accent: .apexStarBlue)
-            LazyVGrid(columns: [GridItem(.flexible(), spacing: Spacing.md),
-                                GridItem(.flexible(), spacing: Spacing.md)], spacing: Spacing.md) {
+            LazyVGrid(columns: AdaptiveLayout.gridColumns(width: libraryGridWidth, spacing: Spacing.md), spacing: Spacing.md) {
                 NavigationLink { StudyMethodLibraryView() } label: {
                     LibraryEntryCard(icon: "lightbulb.max", color: .apexGold,
                                      title: "学习方法",
@@ -133,6 +133,7 @@ struct AtlasView: View {
                                      footnote: "续写 · 应用文弹药")
                 }.buttonStyle(.plain)
             }
+            .onContentWidthChange { libraryGridWidth = $0 }
         }
     }
 }

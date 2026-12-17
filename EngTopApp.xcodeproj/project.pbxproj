@@ -30,7 +30,9 @@
 		4D900AE710987EAB5EB5EDA0 /* QuestionBank+Extended6.swift in Sources */ = {isa = PBXBuildFile; fileRef = C7C476777ADCC8B1CAD86AFB /* QuestionBank+Extended6.swift */; };
 		4DF9BE335742C912B9D34872 /* QuestionBank+Extended.swift in Sources */ = {isa = PBXBuildFile; fileRef = B6B0AC441EB64BA4DA346AFD /* QuestionBank+Extended.swift */; };
 		4E9FAC8D15A3C07A41874970 /* DailyManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = D8F6D061BD464CC03DE75096 /* DailyManager.swift */; };
+		50FA1287A80BFA9F58324C05 /* AdaptiveLayoutTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 786C5E21A8496B443BE38E18 /* AdaptiveLayoutTests.swift */; };
 		52AE790048B2A2841744BB88 /* EngLegal.swift in Sources */ = {isa = PBXBuildFile; fileRef = FDE9E97EDB24828F79531A1E /* EngLegal.swift */; };
+		56E5703E5BA85381687F1A43 /* QuestionBank+EliteTier.swift in Sources */ = {isa = PBXBuildFile; fileRef = 37B23D5F408370B4DDC9BA73 /* QuestionBank+EliteTier.swift */; };
 		5727C4FC29B048A371137D4E /* AppliedWritingPrompt.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2BC732AA9890577794427AE4 /* AppliedWritingPrompt.swift */; };
 		5B02EEF0274C0F8EFB37EF0E /* StudyMethod.swift in Sources */ = {isa = PBXBuildFile; fileRef = C47E510FEE695D3DF847A0BE /* StudyMethod.swift */; };
 		5D7CF351E515FED256789B60 /* QuestionBank+Extended3.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4490F6005AE51FAD89564BA1 /* QuestionBank+Extended3.swift */; };
@@ -46,6 +48,8 @@
 		76EDF2E665674706D1C8A08D /* QuestionBank+Extended5.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1F3BC0D42B301D0D08905068 /* QuestionBank+Extended5.swift */; };
 		770AB229E5C7A04909027B38 /* MockExamView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 88C4442351C5A5DA1DAAE3DA /* MockExamView.swift */; };
 		77F4E1BE165A8FF87BF46BED /* StudyMethodView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C63F30EF5B8223E5F2CFA41E /* StudyMethodView.swift */; };
+		7C800B6162B31E03933976A4 /* EliteTierTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = E457269F4DC9FAF176054F33 /* EliteTierTests.swift */; };
+		7CC47856CF35D3E9FEBB334F /* AdaptiveLayout.swift in Sources */ = {isa = PBXBuildFile; fileRef = 34F1D3FA1F0257208013E1A6 /* AdaptiveLayout.swift */; };
 		8380D00952B7BFB06FC66316 /* KnowledgeLesson.swift in Sources */ = {isa = PBXBuildFile; fileRef = 457069600A9A5101441F054A /* KnowledgeLesson.swift */; };
 		8527F227383D182926C2CEC6 /* MainLineData.swift in Sources */ = {isa = PBXBuildFile; fileRef = 350D2718DC7F58F3D568FA82 /* MainLineData.swift */; };
 		86EED54F65B7B91169DCDC56 /* PromoView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 033B25579786C4619D6659EF /* PromoView.swift */; };
@@ -68,6 +72,7 @@
 		ADE8182E40276BECCF4AC70E /* ThemeColors.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5A4915A6B05A6D48438B926A /* ThemeColors.swift */; };
 		AE36BAA0BB44FC28DDD4FF9B /* LibraryViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = 804E66AC2E0A1C362AC32237 /* LibraryViews.swift */; };
 		B16D12284F71BBA59C9BA1B3 /* LearningGymView.swift in Sources */ = {isa = PBXBuildFile; fileRef = ADC20A47E7DB3B067CE60B3F /* LearningGymView.swift */; };
+		B573CC80EC066F96CFF3D984 /* AppVersion.swift in Sources */ = {isa = PBXBuildFile; fileRef = CFCE9949F1B481D6CC38D725 /* AppVersion.swift */; };
 		B64B51D181A03AC230003A5A /* DesignSystem.swift in Sources */ = {isa = PBXBuildFile; fileRef = 27A7D6B4AEC16757D0A5C06F /* DesignSystem.swift */; };
 		B8C1A2B42AF825B95070FBC9 /* DashboardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FE94C59A8B42F283F85D4A06 /* DashboardView.swift */; };
 		B9F6E6FB1F85DB9F8700FB4B /* QuestionBank+Listening.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0D709C1CE2604376BA0D9369 /* QuestionBank+Listening.swift */; };
@@ -131,8 +136,10 @@
 		2FFAE82E81E8EA70C554B0B8 /* HighFreqPoint.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HighFreqPoint.swift; sourceTree = "<group>"; };
 		30339521EB3CD21434E4963F /* PurchaseManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PurchaseManager.swift; sourceTree = "<group>"; };
 		345CCB6259659EC692B4FCDA /* ContinuationPrompt.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContinuationPrompt.swift; sourceTree = "<group>"; };
+		34F1D3FA1F0257208013E1A6 /* AdaptiveLayout.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AdaptiveLayout.swift; sourceTree = "<group>"; };
 		350D2718DC7F58F3D568FA82 /* MainLineData.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainLineData.swift; sourceTree = "<group>"; };
 		370730B8DF91A353DDFB184D /* VocabStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VocabStore.swift; sourceTree = "<group>"; };
+		37B23D5F408370B4DDC9BA73 /* QuestionBank+EliteTier.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "QuestionBank+EliteTier.swift"; sourceTree = "<group>"; };
 		3B7068126D52D7389B591CD8 /* LibrarySearchView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LibrarySearchView.swift; sourceTree = "<group>"; };
 		3CA9B3878AD44E89ED09F883 /* EngFamilyAdView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EngFamilyAdView.swift; sourceTree = "<group>"; };
 		40B0DEE486A80883B8BA6C25 /* WordBank.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WordBank.swift; sourceTree = "<group>"; };
@@ -152,6 +159,7 @@
 		6B47A2F37D56E9E6F42E8112 /* QuestionBank.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QuestionBank.swift; sourceTree = "<group>"; };
 		6CC6A1FF23B112E4702E28B0 /* WordBank.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = WordBank.json; sourceTree = "<group>"; };
 		72EEA952A20B06D3F8C64350 /* ExamModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExamModel.swift; sourceTree = "<group>"; };
+		786C5E21A8496B443BE38E18 /* AdaptiveLayoutTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AdaptiveLayoutTests.swift; sourceTree = "<group>"; };
 		804E66AC2E0A1C362AC32237 /* LibraryViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LibraryViews.swift; sourceTree = "<group>"; };
 		82BF04D64C13839AE4148DEF /* GainRadar.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GainRadar.swift; sourceTree = "<group>"; };
 		84449B0FF24BFC1CA499FFE6 /* DiagnosisEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DiagnosisEngine.swift; sourceTree = "<group>"; };
@@ -179,6 +187,7 @@
 		C87F2CF75F4DCE3E378FEF98 /* PurchasePolicyTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PurchasePolicyTests.swift; sourceTree = "<group>"; };
 		CA47644965D80FD58E331AF9 /* QuestionBank+Extended7.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "QuestionBank+Extended7.swift"; sourceTree = "<group>"; };
 		CC5A6B5DB9CD02BBE2D7298D /* AppliedWritingWorkshopView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppliedWritingWorkshopView.swift; sourceTree = "<group>"; };
+		CFCE9949F1B481D6CC38D725 /* AppVersion.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppVersion.swift; sourceTree = "<group>"; };
 		D3977724607D725F93583229 /* ReviewView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReviewView.swift; sourceTree = "<group>"; };
 		D419A692BA4A26BB60C5966E /* VocabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VocabView.swift; sourceTree = "<group>"; };
 		D6BC0076CFDC857BC082824D /* QuestionBank+PassageDrill.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "QuestionBank+PassageDrill.swift"; sourceTree = "<group>"; };
@@ -190,6 +199,7 @@
 		DFE9153F8BD714EA0AB572B0 /* PaywallView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PaywallView.swift; sourceTree = "<group>"; };
 		E071059675211D459873AA4A /* GravityChallengeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GravityChallengeView.swift; sourceTree = "<group>"; };
 		E3F5006B2DDE18F089442B12 /* LearningProgressStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LearningProgressStore.swift; sourceTree = "<group>"; };
+		E457269F4DC9FAF176054F33 /* EliteTierTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EliteTierTests.swift; sourceTree = "<group>"; };
 		E546328EC20F6E414ED1B8EC /* EngTopAppTests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = EngTopAppTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		EC0571C5243C8CEA0479262C /* EstimatorEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EstimatorEngine.swift; sourceTree = "<group>"; };
 		EDFACB78AA927B7DE9FC35E0 /* EngTopApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EngTopApp.swift; sourceTree = "<group>"; };
@@ -376,6 +386,8 @@
 		7842FA88376F70881BD64552 /* Renderer */ = {
 			isa = PBXGroup;
 			children = (
+				34F1D3FA1F0257208013E1A6 /* AdaptiveLayout.swift */,
+				CFCE9949F1B481D6CC38D725 /* AppVersion.swift */,
 				27A7D6B4AEC16757D0A5C06F /* DesignSystem.swift */,
 				50BDF7B32C75E4093B525A66 /* ListeningPlayerCard.swift */,
 				C33B57D0FAC36288DA83279B /* PronounceButton.swift */,
@@ -456,6 +468,7 @@
 				2D2EDCC36A8E79351E762F27 /* PhraseBook.swift */,
 				30339521EB3CD21434E4963F /* PurchaseManager.swift */,
 				6B47A2F37D56E9E6F42E8112 /* QuestionBank.swift */,
+				37B23D5F408370B4DDC9BA73 /* QuestionBank+EliteTier.swift */,
 				B6B0AC441EB64BA4DA346AFD /* QuestionBank+Extended.swift */,
 				ACD9E70FFA1E70445AFF070C /* QuestionBank+Extended2.swift */,
 				4490F6005AE51FAD89564BA1 /* QuestionBank+Extended3.swift */,
@@ -481,6 +494,8 @@
 			isa = PBXGroup;
 			children = (
 				C24DB975C65C1AC4ABED99B7 /* AbilityEngineTests.swift */,
+				786C5E21A8496B443BE38E18 /* AdaptiveLayoutTests.swift */,
+				E457269F4DC9FAF176054F33 /* EliteTierTests.swift */,
 				4781458E66980A8E3E6A7077 /* KnowledgeCatalogTests.swift */,
 				F0279FE2D8F4D7AD388975B3 /* LearningAbilityTests.swift */,
 				C87F2CF75F4DCE3E378FEF98 /* PurchasePolicyTests.swift */,
@@ -556,8 +571,8 @@
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
-				0D3AF07D69230E3377304992 /* EngTopApp */,
 				7F79D8ABA5461849FC9EA1B1 /* EngTopAppTests */,
+				0D3AF07D69230E3377304992 /* EngTopApp */,
 			);
 		};
 /* End PBXProject section */
@@ -581,6 +596,8 @@
 			buildActionMask = 2147483647;
 			files = (
 				A023D0E82450CE21F3DA01D0 /* AbilityEngineTests.swift in Sources */,
+				50FA1287A80BFA9F58324C05 /* AdaptiveLayoutTests.swift in Sources */,
+				7C800B6162B31E03933976A4 /* EliteTierTests.swift in Sources */,
 				9D6709325069FE0E0B38C24E /* KnowledgeCatalogTests.swift in Sources */,
 				0E2AE371B4AB2E391952BE96 /* LearningAbilityTests.swift in Sources */,
 				16F88BF24C50BDAA1682047C /* PurchasePolicyTests.swift in Sources */,
@@ -593,6 +610,8 @@
 			buildActionMask = 2147483647;
 			files = (
 				94C291A3BA82F6C35AF5DEDA /* AbilityEngine.swift in Sources */,
+				7CC47856CF35D3E9FEBB334F /* AdaptiveLayout.swift in Sources */,
+				B573CC80EC066F96CFF3D984 /* AppVersion.swift in Sources */,
 				930C3E8FC9D1010EA91A9218 /* AppliedWritingData.swift in Sources */,
 				5727C4FC29B048A371137D4E /* AppliedWritingPrompt.swift in Sources */,
 				112800AD09415FF2E8290A9B /* AppliedWritingWorkshopView.swift in Sources */,
@@ -642,6 +661,7 @@
 				86EED54F65B7B91169DCDC56 /* PromoView.swift in Sources */,
 				2EBE98D4B4E129F3662F5D2D /* PronounceButton.swift in Sources */,
 				5E0B798EC389CCBDCCFA2DE5 /* PurchaseManager.swift in Sources */,
+				56E5703E5BA85381687F1A43 /* QuestionBank+EliteTier.swift in Sources */,
 				4DF9BE335742C912B9D34872 /* QuestionBank+Extended.swift in Sources */,
 				75158CED8158F1B095D10757 /* QuestionBank+Extended2.swift in Sources */,
 				5D7CF351E515FED256789B60 /* QuestionBank+Extended3.swift in Sources */,
@@ -720,7 +740,7 @@
 				CLANG_WARN_UNREACHABLE_CODE = YES;
 				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
 				COPY_PHASE_STRIP = NO;
-				CURRENT_PROJECT_VERSION = 1;
+				CURRENT_PROJECT_VERSION = 2;
 				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
 				DEVELOPMENT_LANGUAGE = "zh-Hans";
 				ENABLE_NS_ASSERTIONS = NO;
@@ -734,7 +754,7 @@
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
 				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
-				MARKETING_VERSION = 1.0.0;
+				MARKETING_VERSION = 1.1.0;
 				MTL_ENABLE_DEBUG_INFO = NO;
 				MTL_FAST_MATH = YES;
 				PRODUCT_NAME = "$(TARGET_NAME)";
@@ -758,7 +778,7 @@
 				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
-				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
@@ -822,7 +842,7 @@
 				CLANG_WARN_UNREACHABLE_CODE = YES;
 				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
 				COPY_PHASE_STRIP = NO;
-				CURRENT_PROJECT_VERSION = 1;
+				CURRENT_PROJECT_VERSION = 2;
 				DEBUG_INFORMATION_FORMAT = dwarf;
 				DEVELOPMENT_LANGUAGE = "zh-Hans";
 				ENABLE_STRICT_OBJC_MSGSEND = YES;
@@ -842,7 +862,7 @@
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
 				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
-				MARKETING_VERSION = 1.0.0;
+				MARKETING_VERSION = 1.1.0;
 				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
 				MTL_FAST_MATH = YES;
 				ONLY_ACTIVE_ARCH = YES;
@@ -884,7 +904,7 @@
 				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
-				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
